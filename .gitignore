@@ -1,0 +1,23 @@
+# Visual Studio / .NET Core
+[Bb]in/
+[Oo]bj/
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+appsettings.Development.json
+*.csproj.user
+Uploads/
+wwwroot/images/
+
+# Node.js / Frontend
+node_modules/
+build/
+dist/
+.env
+.env.local
+.env.*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

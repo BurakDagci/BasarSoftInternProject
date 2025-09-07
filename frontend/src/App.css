@@ -1,0 +1,25 @@
+.App {
+    text-align: center;
+}
+
+.main-container {
+    display: flex;
+    height: calc(100vh - 58px);
+}
+
+.map-container {
+    flex-grow: 1;
+    position: relative;
+}
+
+.App.edit-mode-translate .map-container {
+    cursor: move;
+}
+
+.App.edit-mode-modify .map-container {
+    cursor: grab;
+}
+
+.Toastify__toast-container--top-left {
+    margin-top: 70px;
+}

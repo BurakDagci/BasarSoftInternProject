@@ -1,0 +1,303 @@
+/* Ana konteyner için stil */
+.feature-list-container {
+    width: 350px;
+    background-color: #f9f9f9;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: -2px 0 5px rgba(0,0,0,0.1);
+}
+
+    .feature-list-container h2 {
+        font-size: 1.3rem;
+        color: #333;
+        margin: 0 0 16px 0;
+        padding-bottom: 10px;
+        border-bottom: 2px solid #007bff;
+        align-self: flex-start;
+    }
+
+/* Arama ve filtre konteynerlarý */
+.search-container, .wkt-search-container {
+    margin-bottom: 16px;
+    position: relative;
+}
+
+/* Liste filtreleme arama kutusu */
+.search-input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #dcdfe6;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+}
+
+    .search-input:focus {
+        outline: none;
+        border-color: #4a90e2;
+        box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.2);
+    }
+
+/* WKT Arama Bölümü */
+.wkt-textarea-search {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    margin-bottom: 5px;
+    font-family: 'Open Sans', sans-serif;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    resize: vertical;
+    min-height: 60px;
+    max-height: 150px;
+}
+
+.wkt-search-button {
+    width: 100%;
+    padding: 8px;
+    background-color: #5cb85c;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+    .wkt-search-button:hover {
+        background-color: #4cae4c;
+    }
+
+/* Konum Listesi */
+.feature-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    flex-grow: 1;
+    overflow-x: hidden;
+    overflow-y: auto;
+    min-height: 200px;
+}
+
+/* Liste elemaný */
+.feature-item {
+    padding: 14px 10px;
+    cursor: pointer;
+    border-bottom: 1px solid #f0f0f0;
+    transition: all 0.2s ease;
+    border-radius: 6px;
+    margin-bottom: 4px;
+    position: relative; /* GÜNCELLEME: Konumlandýrma için eklendi */
+}
+
+    .feature-item:last-child {
+        border-bottom: none;
+    }
+
+    .feature-item:hover {
+        background-color: #f8f9fa;
+        transform: translateX(4px);
+    }
+
+/* Arama sonucu bulunamadýðýnda gösterilecek mesaj */
+.feature-item-empty {
+    text-align: center;
+    padding: 20px;
+    color: #888;
+    background-color: #fff;
+    border-radius: 6px;
+}
+
+/* Filtreleme Dropdown */
+.filter-container {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+    .filter-container label {
+        margin-bottom: 5px;
+        font-size: 14px;
+        color: #555;
+        text-align: left;
+    }
+
+.type-filter-dropdown {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: white;
+    font-size: 14px;
+}
+
+.feature-item-content {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.feature-name {
+    font-weight: 600;
+    font-size: 1rem;
+    color: #495057;
+    margin-bottom: 4px;
+}
+
+.feature-item:hover .feature-name {
+    color: #007bff;
+}
+
+.feature-type {
+    font-size: 0.8rem;
+    padding: 3px 8px;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    font-weight: 500;
+    align-self: flex-start;
+}
+
+    .feature-type.type-point {
+        color: #0056b3;
+        background-color: #cce5ff;
+        border-color: #b8daff;
+    }
+
+    .feature-type.type-polygon {
+        color: #721c24;
+        background-color: #f8d7da;
+        border-color: #f5c6cb;
+    }
+
+    .feature-type.type-linestring {
+        color: #856404;
+        background-color: #fff3cd;
+        border-color: #ffeeba;
+    }
+
+    .feature-type.type-default {
+        color: #383d41;
+        background-color: #e2e3e5;
+        border-color: #d6d8db;
+    }
+
+/* --- YENÝ EKLENEN KATEGORÝ ETÝKETÝ STÝLÝ --- */
+.feature-category-badge {
+    position: absolute;
+    bottom: 10px;
+    right: 12px;
+    background-color: #6c757d;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 10px;
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+/* --- YENÝ STÝL SONU --- */
+
+/* Alan seçimi aktif banner'ý için stiller */
+.selection-active-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: #eef7ff;
+    border: 1px solid #b3d7ff;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #004085;
+}
+
+.clear-selection-button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+    .clear-selection-button:hover {
+        background-color: #0056b3;
+    }
+
+.list-content-wrapper {
+    flex-grow: 1;
+    overflow-y: auto;
+    position: relative;
+}
+
+.loading-indicator {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.8);
+    z-index: 10;
+}
+
+.spinner {
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #3498db;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    animation: spin 1s linear infinite;
+    margin-bottom: 10px;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.pagination-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+    border-top: 1px solid #e0e0e0;
+    background-color: #f7f7f7;
+    flex-shrink: 0;
+}
+
+.page-btn {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 5px 12px;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+    .page-btn:hover:not(:disabled) {
+        background-color: #f0f0f0;
+    }
+
+    .page-btn:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+    }
+
+.page-info {
+    font-size: 0.9em;
+    color: #555;
+}
